@@ -1,0 +1,14 @@
+C:\Users\42501827899\Desktop\BecEndLista2\Exercio10\bin\Debug\net9.0\Exercio10.exe
+C:\Users\42501827899\Desktop\BecEndLista2\Exercio10\bin\Debug\net9.0\Exercio10.deps.json
+C:\Users\42501827899\Desktop\BecEndLista2\Exercio10\bin\Debug\net9.0\Exercio10.runtimeconfig.json
+C:\Users\42501827899\Desktop\BecEndLista2\Exercio10\bin\Debug\net9.0\Exercio10.dll
+C:\Users\42501827899\Desktop\BecEndLista2\Exercio10\bin\Debug\net9.0\Exercio10.pdb
+C:\Users\42501827899\Desktop\BecEndLista2\Exercio10\obj\Debug\net9.0\Exercio10.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\42501827899\Desktop\BecEndLista2\Exercio10\obj\Debug\net9.0\Exercio10.AssemblyInfoInputs.cache
+C:\Users\42501827899\Desktop\BecEndLista2\Exercio10\obj\Debug\net9.0\Exercio10.AssemblyInfo.cs
+C:\Users\42501827899\Desktop\BecEndLista2\Exercio10\obj\Debug\net9.0\Exercio10.csproj.CoreCompileInputs.cache
+C:\Users\42501827899\Desktop\BecEndLista2\Exercio10\obj\Debug\net9.0\Exercio10.dll
+C:\Users\42501827899\Desktop\BecEndLista2\Exercio10\obj\Debug\net9.0\refint\Exercio10.dll
+C:\Users\42501827899\Desktop\BecEndLista2\Exercio10\obj\Debug\net9.0\Exercio10.pdb
+C:\Users\42501827899\Desktop\BecEndLista2\Exercio10\obj\Debug\net9.0\Exercio10.genruntimeconfig.cache
+C:\Users\42501827899\Desktop\BecEndLista2\Exercio10\obj\Debug\net9.0\ref\Exercio10.dll
